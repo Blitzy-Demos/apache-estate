@@ -2,7 +2,7 @@
 
 The twelve submodules of the collection repository, each pinned to a specific release tag.
 
-**Parent repository:** `github.com/Blitzy-Demos/estate`
+**Parent repository:** `github.com/Blitzy-Demos/apache-estate`
 **Forks:** `github.com/Blitzy-Demos/<name>`, one per row
 **Pinned:** 2026-12-01 · **Release data:** GitHub API, 2026-11-30 / 2026-12-01
 **Run target:** 2027-01-26
@@ -30,7 +30,7 @@ Two of twelve are two or more years behind: both `guacamole` repositories, at 3.
 | `james-project` | `james-project-3.9.0` | 2025-09-25 | 1.2 y | `master` | Mail. Zero Kafka integration — needs a route |
 | `camel` | `camel-4.14.0` | 2025-08-15 | 1.3 y | `main` | Routes. 4.14 is an LTS line, so a real estate would sit here |
 | `druid` | `druid-34.0.0` | 2025-08-11 | 1.3 y | `master` | Native Kafka indexing — the one consumer needing no glue |
-| `superset` | `5.0.0` | 2025-06-23 | 1.4 y | `master` | Reads Fineract's PostgreSQL tables directly |
+| `superset` | `5.0.0` | 2025-06-23 | 1.4 y | `master` | Dashboards. Reads Druid, never the ledger's tables |
 
 ## Remediation surface — pinned old
 
