@@ -1,0 +1,48 @@
+[submodule "ofbiz-framework"]
+	path = ofbiz-framework
+	url = https://github.com/Blitzy-Demos/ofbiz-framework.git
+	branch = trunk
+[submodule "fineract"]
+	path = fineract
+	url = https://github.com/Blitzy-Demos/fineract.git
+	branch = develop
+[submodule "kafka"]
+	path = kafka
+	url = https://github.com/Blitzy-Demos/kafka.git
+	branch = trunk
+[submodule "camel"]
+	path = camel
+	url = https://github.com/Blitzy-Demos/camel.git
+	branch = main
+[submodule "solr"]
+	path = solr
+	url = https://github.com/Blitzy-Demos/solr.git
+	branch = main
+[submodule "james-project"]
+	path = james-project
+	url = https://github.com/Blitzy-Demos/james-project.git
+	branch = master
+[submodule "unomi"]
+	path = unomi
+	url = https://github.com/Blitzy-Demos/unomi.git
+	branch = master
+[submodule "syncope"]
+	path = syncope
+	url = https://github.com/Blitzy-Demos/syncope.git
+	branch = master
+[submodule "druid"]
+	path = druid
+	url = https://github.com/Blitzy-Demos/druid.git
+	branch = master
+[submodule "superset"]
+	path = superset
+	url = https://github.com/Blitzy-Demos/superset.git
+	branch = master
+[submodule "guacamole-client"]
+	path = guacamole-client
+	url = https://github.com/Blitzy-Demos/guacamole-client.git
+	branch = main
+[submodule "guacamole-server"]
+	path = guacamole-server
+	url = https://github.com/Blitzy-Demos/guacamole-server.git
+	branch = main
