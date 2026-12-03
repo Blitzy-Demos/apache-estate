@@ -5,7 +5,7 @@ The twelve submodules of the collection repository, each pinned to a specific re
 **Parent repository:** `github.com/Blitzy-Demos/apache-estate`
 **Forks:** `github.com/Blitzy-Demos/<name>`, one per row
 **Pinned:** 2026-12-01 · **Release data:** GitHub API, 2026-11-30 / 2026-12-01
-**Run target:** 2027-01-26
+**Run target:** not set — the pins are fixed, the freeze date is not
 
 ## Why the pins are not all current
 
